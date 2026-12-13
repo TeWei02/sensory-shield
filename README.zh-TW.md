@@ -4,6 +4,23 @@
 
 </div>
 
+## 示範 · Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="示範 · Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[過載網頁] --> B[內容腳本]
+    B --> C[感官設定檔]
+    C --> D[安靜閱讀介面]
+```
+
+
+
 > 把資訊過載的網頁轉換成冷靜、低刺激閱讀檢視的 Manifest V3 瀏覽器擴充功能。
 
 [![版本](https://img.shields.io/badge/version-1.0.1-2563eb.svg)](#)
