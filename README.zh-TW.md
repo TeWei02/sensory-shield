@@ -1,4 +1,8 @@
-# Sensory Shield
+<div align="center">
+
+<img src="assets/banner.svg" alt="Sensory Shield" width="100%"/>
+
+</div>
 
 > 把資訊過載的網頁轉換成冷靜、低刺激閱讀檢視的 Manifest V3 瀏覽器擴充功能。
 
