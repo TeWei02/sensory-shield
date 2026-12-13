@@ -3,6 +3,12 @@
 <img src="assets/banner.svg" alt="sensory-shield" width="100%"/>
 
 </div>
+<div align="center">
+
+[![線上試用 Live Demo](https://img.shields.io/badge/線上試用-Live_Demo-0d4f5e?style=for-the-badge&logo=githubpages&logoColor=white)](https://tewei02.github.io/sensory-shield/)
+
+</div>
+
 
 ## Demo
 
